@@ -1,5 +1,4 @@
 import express from 'express';
-import { loggingMiddleware } from '../middleware/loggingMiddleware.js';
 
 const router = express.Router();
 
