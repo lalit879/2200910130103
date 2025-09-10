@@ -1,4 +1,4 @@
-import { Log } from './loggingMiddleware.js';
+import { loggingMiddleware } from './loggingMiddleware.js';
 
 export function errorHandler(err, req, res, next) {
   Log('backend', 'error', 'handler', `Error: ${err.message}`);
